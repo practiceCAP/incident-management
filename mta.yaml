@@ -27,7 +27,7 @@ modules:
       - name: MyHANAApp-auth
       - name: MyHANAApp-db
 
-  - name: MyHANAApp-db-deployer=
+  - name: MyHANAApp-db-deployer
     type: hdb
     path: gen/db
     parameters:
